@@ -1,1 +1,0 @@
-# trote-solidario-1
